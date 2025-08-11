@@ -1,0 +1,20 @@
+# Visual Studio cache and build folders
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Entity Framework auto-generated migration snapshots
+[Mm]igrations/*Designer.cs
+[Mm]igrations/*Snapshot.cs
+
+# Local database files
+*.db
+*.db-shm
+*.db-wal
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
